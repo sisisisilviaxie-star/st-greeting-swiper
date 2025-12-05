@@ -1,0 +1,9 @@
+{
+  "display_name": "Greeting Swiper",
+  "name": "greeting-swiper",
+  "author": "YourName",
+  "version": "1.0.0",
+  "description": "Adds Previous/Next/Jump buttons to greeting messages.",
+  "loading_order": 1,
+  "requires": []
+}
